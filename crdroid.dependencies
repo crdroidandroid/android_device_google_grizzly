@@ -1,0 +1,11 @@
+[
+  {
+    "repository": "crdroidandroid/android_device_google_spacecraft",
+    "target_path": "device/google/spacecraft"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_google_grizzly",
+    "target_path": "vendor/google/grizzly",
+    "remote":"crdroid-gitlab"
+  }
+]
